@@ -1,0 +1,6 @@
+{
+  "name": "Sabores Jujeños - Menú Digital",
+  "description": "Menú digital responsivo para Sabores Jujeños con menú diario actualizable, categorías fijas, cafetería, bebidas y buscador rápido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

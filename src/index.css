@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  /* Paleta Sabores Jujeños — Variables centralizadas para reemplazo rápido */
+  --sj-bg: #faf7f2;
+  --sj-surface: #ffffff;
+  --sj-surface-muted: #f2ece3;
+  --sj-border: #e5ddd1;
+  --sj-ink: #1f1a17;
+  --sj-ink-muted: #5e524a;
+  --sj-accent: #b34b20;
+  --sj-accent-hover: #923a16;
+  --sj-accent-soft: #fbf0ea;
+  --sj-success: #25643a;
+  --sj-success-soft: #ebf5ee;
+  --sj-muted-state: #6b615b;
+  --sj-muted-surface: #efeae2;
+
+  --sj-font-display: "Fraunces", Georgia, serif;
+  --sj-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--sj-bg);
+    color: var(--sj-ink);
+    font-family: var(--sj-font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--sj-bg);
+    color: var(--sj-ink);
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: var(--sj-font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
