@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import dotenv from 'dotenv';
 import express, { type Request, type Response } from 'express';
-import { createInitialMenuData, SHARED_DISH_IMAGE_PATH } from '../src/data/initialMenu.ts';
+import { createInitialMenuData, getCategoryImage } from '../src/data/initialMenu.ts';
 import type { CategoryId, DietaryTag, MenuData, MenuItem } from '../src/types/menu.ts';
 
 dotenv.config();
@@ -434,7 +434,7 @@ export async function adminCreateItemHandler(req: HandlerRequest, res: HandlerRe
       price: Math.round(price),
       imageUrl: sanitizeUrlInput(
         req.body?.imageUrl,
-        data.businessInfo.defaultDishImage || SHARED_DISH_IMAGE_PATH,
+        getCategoryImage(categoryId),
       ),
       available,
       featured,

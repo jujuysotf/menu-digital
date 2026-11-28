@@ -11,7 +11,12 @@ import {
   X,
 } from 'lucide-react';
 import { type FormEvent, useEffect, useMemo, useState } from 'react';
-import { formatTodayLabelEsAR, SHARED_DISH_IMAGE_PATH } from '../data/initialMenu.ts';
+import {
+  CATEGORY_IMAGES,
+  formatTodayLabelEsAR,
+  getCategoryImage,
+  SHARED_DISH_IMAGE_PATH,
+} from '../data/initialMenu.ts';
 import type { CategoryId, DietaryTag, MenuData, MenuItem } from '../types/menu.ts';
 import { formatArs, normalizeText } from '../utils/format.ts';
 
@@ -309,7 +314,7 @@ export function AdminPanel({
       name: '',
       description: '',
       price: '',
-      imageUrl: data.businessInfo.defaultDishImage || SHARED_DISH_IMAGE_PATH,
+      imageUrl: getCategoryImage(defaultCategory),
       available: true,
       featured: false,
       tags: [],
@@ -350,7 +355,7 @@ export function AdminPanel({
         name: editingForm.name.trim(),
         description: editingForm.description.trim(),
         price: numericPrice,
-        imageUrl: editingForm.imageUrl.trim() || SHARED_DISH_IMAGE_PATH,
+        imageUrl: editingForm.imageUrl.trim() || getCategoryImage(editingForm.categoryId),
         available: editingForm.available,
         featured: editingForm.featured,
         tags: editingForm.tags,
@@ -1120,9 +1125,23 @@ export function AdminPanel({
                   </label>
                   <select
                     value={editingForm.categoryId}
-                    onChange={(e) =>
-                      setEditingForm({ ...editingForm, categoryId: e.target.value as CategoryId })
-                    }
+                    onChange={(e) => {
+                      const nextCategory = e.target.value as CategoryId;
+                      const presetValues = new Set([
+                        SHARED_DISH_IMAGE_PATH,
+                        ...Object.values(CATEGORY_IMAGES),
+                      ]);
+                      const shouldUpdateImage =
+                        !editingForm.imageUrl.trim() ||
+                        presetValues.has(editingForm.imageUrl.trim());
+                      setEditingForm({
+                        ...editingForm,
+                        categoryId: nextCategory,
+                        imageUrl: shouldUpdateImage
+                          ? getCategoryImage(nextCategory)
+                          : editingForm.imageUrl,
+                      });
+                    }}
                     className="mt-1 h-11 w-full rounded-xl border border-[var(--sj-border)] bg-[var(--sj-bg)] px-3 text-sm"
                   >
                     {data.categories.map((cat) => (
@@ -1185,7 +1204,7 @@ export function AdminPanel({
                   type="text"
                   value={editingForm.imageUrl}
                   onChange={(e) => setEditingForm({ ...editingForm, imageUrl: e.target.value })}
-                  placeholder="/assets/plato-ejemplo.jpg"
+                  placeholder={getCategoryImage(editingForm.categoryId)}
                   className="mt-1 h-11 w-full rounded-xl border border-[var(--sj-border)] bg-[var(--sj-bg)] px-3.5 text-sm"
                 />
               </div>

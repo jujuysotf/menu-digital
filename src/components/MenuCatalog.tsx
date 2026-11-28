@@ -29,6 +29,8 @@ function MenuItemCard({
 }) {
   const [imgError, setImgError] = useState(false);
   const src = sanitizeImageUrl(item.imageUrl, fallbackImage);
+  const isBottlePhoto =
+    src.startsWith('/assets/bebidas/') && !src.endsWith('limonada.jpg');
 
   return (
     <button
@@ -83,7 +85,13 @@ function MenuItemCard({
         </div>
       </div>
 
-      <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-[var(--sj-surface-muted)] sm:h-28 sm:w-32">
+      <div
+        className={`relative h-24 w-24 shrink-0 overflow-hidden rounded-xl sm:h-28 sm:w-32 ${
+          isBottlePhoto
+            ? 'border border-[var(--sj-border)]/60 bg-white'
+            : 'bg-[var(--sj-surface-muted)]'
+        }`}
+      >
         {!imgError ? (
           <img
             src={src}
@@ -91,9 +99,9 @@ function MenuItemCard({
             loading="lazy"
             referrerPolicy="no-referrer"
             onError={() => setImgError(true)}
-            className={`h-full w-full object-cover transition-transform duration-200 group-hover:scale-[1.03] ${
-              !item.available ? 'grayscale opacity-65' : ''
-            }`}
+            className={`h-full w-full transition-transform duration-200 group-hover:scale-[1.03] ${
+              isBottlePhoto ? 'object-contain p-1.5' : 'object-cover'
+            } ${!item.available ? 'grayscale opacity-65' : ''}`}
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center text-[var(--sj-ink-muted)]">

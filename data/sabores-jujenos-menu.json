@@ -69,14 +69,14 @@
       "name": "Locro Pulsudo Jujeño",
       "description": "Maíz blanco, porotos, zapallo criollo, panceta, chorizo colorado y salsa picante aparte.",
       "price": 11800,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/menu-diario.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Sugerencia de la casa",
         "Sin TACC"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "md-2",
@@ -84,14 +84,14 @@
       "name": "Guiso de Quinoa y Verduras de la Quebrada",
       "description": "Quinoa real cocida a fuego lento con papas andinas, choclo, morrón y queso de cabra.",
       "price": 9600,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/menu-diario.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Vegetariano",
         "Sin TACC"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "md-3",
@@ -99,13 +99,13 @@
       "name": "Cazuela de Cordero al Malbec",
       "description": "Cocción lenta de 4 horas con papas rústicas, zanahorias y romero fresco.",
       "price": 13400,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/menu-diario.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Sugerencia de la casa"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "md-4",
@@ -113,14 +113,14 @@
       "name": "Humita en Chala (2 unidades)",
       "description": "Choclo rallado, albahaca, cebolla rehogada y queso fresco, servida con salsa criolla.",
       "price": 8900,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/menu-diario.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Vegetariano",
         "Sin TACC"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "md-5",
@@ -128,13 +128,13 @@
       "name": "Pollo al Horno con Papas Doradas",
       "description": "Cuarto trasero marinado al limón y pimentón dulce, acompañado con ensalada mixta.",
       "price": 10200,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/menu-diario.jpg",
       "available": false,
       "featured": false,
       "tags": [
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "emp-1",
@@ -142,13 +142,13 @@
       "name": "Empanada Jujeña de Carne Cortada a Cuchillo (Unidad)",
       "description": "Carne vacuna, papa en cubos pequeños, verdeo, comino y pimentón de Cachi.",
       "price": 1600,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/empanadas.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Sugerencia de la casa"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "emp-2",
@@ -156,13 +156,13 @@
       "name": "Media Docena de Empanadas Surtidas (6 unidades)",
       "description": "Elegí entre carne cortada a cuchillo, pollo desmenuzado, jamón y queso o queso y cebolla.",
       "price": 9000,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/empanadas.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Para compartir"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "emp-3",
@@ -170,14 +170,14 @@
       "name": "Docena de Empanadas Jujeñas (12 unidades)",
       "description": "Horneadas o fritas al momento. Incluye yasgua casera (salsa de tomate picante).",
       "price": 17200,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/empanadas.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Para compartir",
         "Sugerencia de la casa"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "emp-4",
@@ -185,13 +185,13 @@
       "name": "Empanada de Queso de Cabra y Choclo (Unidad)",
       "description": "Relleno cremoso con queso artesanal, granos de choclo dulce y albahaca.",
       "price": 1650,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/empanadas.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Vegetariano"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "emp-5",
@@ -199,13 +199,13 @@
       "name": "Empanada de Pollo al Verdeo (Unidad)",
       "description": "Pechuga desmenuzada lentamente con cebolla de verdeo, morrón rojo y caldo casero.",
       "price": 1550,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/empanadas.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "piz-1",
@@ -213,14 +213,14 @@
       "name": "Pizza Muzzarella Individual (4 porciones)",
       "description": "Salsa de tomate natural, abundante muzzarella, orégano serrano y aceitunas verdes.",
       "price": 7800,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/pizzas.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Vegetariano",
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "piz-2",
@@ -228,14 +228,14 @@
       "name": "Pizza Muzzarella Grande (8 porciones)",
       "description": "Ideal para compartir: masa crocante, salsa casera, muzzarella fundida y aceitunas.",
       "price": 13500,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/pizzas.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Para compartir",
         "Vegetariano"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "piz-3",
@@ -243,14 +243,14 @@
       "name": "Pizza Especial Jujeña Grande (8 porciones)",
       "description": "Muzzarella, jamón cocido, morrones asados al horno de barro y huevo rallado.",
       "price": 15900,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/pizzas.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Para compartir",
         "Sugerencia de la casa"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "piz-4",
@@ -258,14 +258,14 @@
       "name": "Pizza Fugazzeta Rellena (8 porciones)",
       "description": "Doble masa rellena con muzzarella y cebolla caramelizada con pimienta negra.",
       "price": 16400,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/pizzas.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Para compartir",
         "Vegetariano"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "nap-1",
@@ -273,13 +273,13 @@
       "name": "Milanesa Napolitana Individual con Fritas",
       "description": "Nalga de ternera con salsa filetto casera, jamón, muzzarella y papas fritas bastón.",
       "price": 12900,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/napolitanas.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "nap-2",
@@ -287,14 +287,14 @@
       "name": "Napolitana XL para Compartir (2 a 3 personas)",
       "description": "Porción generosa cubierta con tomate en rodajas, ajo perejil, muzzarella y lluvia de papas.",
       "price": 22500,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/napolitanas.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Para compartir",
         "Sugerencia de la casa"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "nap-3",
@@ -302,13 +302,13 @@
       "name": "Suprema Napolitana con Puré Mixto",
       "description": "Pechuga de pollo empanada con salsa suave, muzzarella y puré de papa y calabaza.",
       "price": 12200,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/napolitanas.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "mil-1",
@@ -316,13 +316,13 @@
       "name": "Milanesa Clásica de Ternera al Plato",
       "description": "Acompañada a elección con papas fritas caseras, puré o ensalada completa.",
       "price": 10900,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/milanesas.png",
       "available": true,
       "featured": false,
       "tags": [
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "mil-2",
@@ -330,13 +330,13 @@
       "name": "Milanesa a Caballo con Papas Rústicas",
       "description": "Milanesa de carne coronada con dos huevos fritos de campo y papas al pimentón.",
       "price": 12400,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/milanesas.png",
       "available": true,
       "featured": false,
       "tags": [
         "Sugerencia de la casa"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "mil-3",
@@ -344,13 +344,13 @@
       "name": "Sándwich de Milanesa Completo (Pan Casero)",
       "description": "Pan recién horneado, milanesa tierna, lechuga, tomate, jamón, queso y mayonesa casera.",
       "price": 9800,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/milanesas.png",
       "available": true,
       "featured": true,
       "tags": [
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "mil-4",
@@ -358,13 +358,13 @@
       "name": "Milanesa de Berenjena Gratinada",
       "description": "Opción vegetariana rebozada en avena y pan rallado, gratinada con queso y ensalada verde.",
       "price": 9400,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/milanesas.png",
       "available": true,
       "featured": false,
       "tags": [
         "Vegetariano"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "caf-1",
@@ -372,13 +372,13 @@
       "name": "Café Común (Pocillo / Jarrito)",
       "description": "Clásico café de máquina tostado equilibrado, servido bien caliente.",
       "price": 2600,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/cafeteria.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "caf-2",
@@ -386,13 +386,13 @@
       "name": "Café Silvestre (El de Siempre)",
       "description": "Taza grande tradicional estilo norteño: café filtrado suave, aromático y rendidor.",
       "price": 3100,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/cafeteria.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Sugerencia de la casa"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "caf-3",
@@ -400,14 +400,14 @@
       "name": "Submarino Clásico",
       "description": "Vaso alto de leche espumada bien caliente con barra entera de chocolate semiamargo.",
       "price": 4200,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/cafeteria.jpg",
       "available": true,
       "featured": true,
       "tags": [
         "Sin TACC",
         "Clásico"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "caf-4",
@@ -415,13 +415,13 @@
       "name": "Café con Leche + 2 Tortillas Jujeñas",
       "description": "Tazón de café con leche acompañado de dos tortillas caseras tibias.",
       "price": 4900,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/cafeteria.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Sugerencia de la casa"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "caf-5",
@@ -429,93 +429,163 @@
       "name": "Té de Hierbas Andinas / Mate Cocido",
       "description": "Infusión caliente con selección de muña, cedrón, coca o mate cocido tradicional.",
       "price": 2400,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/cafeteria.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Vegetariano",
         "Sin TACC"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "beb-1",
       "categoryId": "bebidas",
-      "name": "Coca-Cola Original / Sin Azúcar (500 ml)",
-      "description": "Botella individual bien fría.",
+      "name": "Coca-Cola Sabor Original (500 ml)",
+      "description": "Gaseosa Coca-Cola clásica en botella individual bien fría.",
       "price": 2900,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/bebidas/coca-cola-500.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Sin TACC"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "beb-2",
       "categoryId": "bebidas",
-      "name": "Coca-Cola Familiar (1,5 L)",
+      "name": "Coca-Cola Sin Azúcares (500 ml)",
+      "description": "Coca-Cola Zero Azúcares en botella individual bien fría.",
+      "price": 2900,
+      "imageUrl": "/assets/bebidas/coca-cola-sin-azucar-500.jpg",
+      "available": true,
+      "featured": false,
+      "tags": [
+        "Sin TACC"
+      ],
+      "updatedAt": "2026-11-28T16:55:45.196Z"
+    },
+    {
+      "id": "beb-3",
+      "categoryId": "bebidas",
+      "name": "Coca-Cola Sabor Original Familiar (1,5 L)",
       "description": "Botella grande para compartir en la mesa.",
       "price": 5400,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/bebidas/coca-cola-1500.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Para compartir",
         "Sin TACC"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
-    },
-    {
-      "id": "beb-3",
-      "categoryId": "bebidas",
-      "name": "Sprite / Fanta Naranja (500 ml)",
-      "description": "Gaseosa individual fría en botella.",
-      "price": 2900,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
-      "available": true,
-      "featured": false,
-      "tags": [
-        "Sin TACC"
-      ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "beb-4",
       "categoryId": "bebidas",
-      "name": "Agua Saborizada Aquarius (500 ml)",
-      "description": "Sabores disponibles: manzana, pomelo o pera.",
-      "price": 2700,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "name": "Sprite Lima-Limón (500 ml)",
+      "description": "Gaseosa sabor lima-limón bien fría en botella individual.",
+      "price": 2900,
+      "imageUrl": "/assets/bebidas/sprite-500.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Sin TACC"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "beb-5",
       "categoryId": "bebidas",
-      "name": "Agua Mineral Con o Sin Gas (500 ml)",
-      "description": "Agua pura de vertiente, con o sin gas.",
-      "price": 2300,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "name": "Fanta Naranja (500 ml)",
+      "description": "Gaseosa sabor naranja bien fría en botella individual.",
+      "price": 2900,
+      "imageUrl": "/assets/bebidas/fanta-500.jpg",
       "available": true,
       "featured": false,
       "tags": [
         "Sin TACC"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     },
     {
       "id": "beb-6",
       "categoryId": "bebidas",
+      "name": "Agua Saborizada Aquarius Manzana (500 ml)",
+      "description": "Agua saborizada sin gas con jugo de manzana, bien fría.",
+      "price": 2700,
+      "imageUrl": "/assets/bebidas/aquarius-manzana.jpg",
+      "available": true,
+      "featured": false,
+      "tags": [
+        "Sin TACC"
+      ],
+      "updatedAt": "2026-11-28T16:55:45.196Z"
+    },
+    {
+      "id": "beb-7",
+      "categoryId": "bebidas",
+      "name": "Agua Saborizada Aquarius Pomelo (500 ml)",
+      "description": "Agua saborizada sin gas sabor pomelo, bien fría.",
+      "price": 2700,
+      "imageUrl": "/assets/bebidas/aquarius-pomelo.jpg",
+      "available": true,
+      "featured": false,
+      "tags": [
+        "Sin TACC"
+      ],
+      "updatedAt": "2026-11-28T16:55:45.196Z"
+    },
+    {
+      "id": "beb-8",
+      "categoryId": "bebidas",
+      "name": "Agua Saborizada Aquarius Pera (600 ml)",
+      "description": "Agua saborizada sin gas con jugo de pera, bien fría.",
+      "price": 2800,
+      "imageUrl": "/assets/bebidas/aquarius-pera.jpg",
+      "available": true,
+      "featured": false,
+      "tags": [
+        "Sin TACC"
+      ],
+      "updatedAt": "2026-11-28T16:55:45.196Z"
+    },
+    {
+      "id": "beb-9",
+      "categoryId": "bebidas",
+      "name": "Agua Mineral Villavicencio Sin Gas (500 ml)",
+      "description": "Agua mineral natural de manantial sin gas.",
+      "price": 2300,
+      "imageUrl": "/assets/bebidas/agua-sin-gas.jpg",
+      "available": true,
+      "featured": false,
+      "tags": [
+        "Sin TACC"
+      ],
+      "updatedAt": "2026-11-28T16:55:45.196Z"
+    },
+    {
+      "id": "beb-10",
+      "categoryId": "bebidas",
+      "name": "Agua Mineral Villavicencio Con Gas (500 ml)",
+      "description": "Agua mineral natural de manantial gasificada.",
+      "price": 2300,
+      "imageUrl": "/assets/bebidas/agua-con-gas.jpg",
+      "available": true,
+      "featured": false,
+      "tags": [
+        "Sin TACC"
+      ],
+      "updatedAt": "2026-11-28T16:55:45.196Z"
+    },
+    {
+      "id": "beb-11",
+      "categoryId": "bebidas",
       "name": "Limonada Casera con Jengibre y Menta (Jarra 1 L)",
       "description": "Exprimida al instante con hielo, rodajas de limón y menta fresca.",
       "price": 5200,
-      "imageUrl": "/assets/plato-ejemplo.jpg",
+      "imageUrl": "/assets/bebidas/limonada.jpg",
       "available": true,
       "featured": true,
       "tags": [
@@ -523,7 +593,7 @@
         "Sin TACC",
         "Vegetariano"
       ],
-      "updatedAt": "2026-11-28T15:56:53.651Z"
+      "updatedAt": "2026-11-28T16:55:45.196Z"
     }
   ]
 }

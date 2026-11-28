@@ -31,6 +31,8 @@ export function ProductModal({ item, category, fallbackImage, onClose }: Product
   if (!item) return null;
 
   const imgSrc = sanitizeImageUrl(item.imageUrl, fallbackImage);
+  const isBottlePhoto =
+    imgSrc.startsWith('/assets/bebidas/') && !imgSrc.endsWith('limonada.jpg');
 
   return (
     <div
@@ -49,14 +51,20 @@ export function ProductModal({ item, category, fallbackImage, onClose }: Product
           <div className="h-1.5 w-10 rounded-full bg-[var(--sj-border)]" />
         </div>
 
-        <div className="relative aspect-[4/3] w-full bg-[var(--sj-surface-muted)]">
+        <div
+          className={`relative aspect-[4/3] w-full ${
+            isBottlePhoto ? 'bg-white' : 'bg-[var(--sj-surface-muted)]'
+          }`}
+        >
           {!imgFailed ? (
             <img
               src={imgSrc}
               alt={item.name}
               referrerPolicy="no-referrer"
               onError={() => setImgFailed(true)}
-              className={`h-full w-full object-cover ${!item.available ? 'grayscale opacity-75' : ''}`}
+              className={`h-full w-full ${
+                isBottlePhoto ? 'object-contain p-3' : 'object-cover'
+              } ${!item.available ? 'grayscale opacity-75' : ''}`}
             />
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-2 bg-[var(--sj-surface-muted)] text-[var(--sj-ink-muted)]">
